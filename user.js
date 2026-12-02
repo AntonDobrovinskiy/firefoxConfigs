@@ -189,3 +189,5 @@ user_pref("zen.tab-unloader.enabled", true);
 // Put unused Zen tabs to sleep after 45 minutes.
 // Matches our Firefox rule above so both browsers behave like twins!
 user_pref("zen.tab-unloader.timeout-minutes", 45);
+
+user_pref("browser.tabs.allow_transparent_browser", true);
