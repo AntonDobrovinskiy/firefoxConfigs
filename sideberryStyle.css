@@ -1,0 +1,17 @@
+/* Прозрачный фон и скругление вкладок под стиль Liquid Fox */
+html,
+body,
+#root.root {
+  background: transparent !important;
+  --frame-bg: transparent !important;
+  --toolbar-bg: transparent !important;
+  --tabs-border-radius: 8px !important;
+  --tabs-bg-hover: rgba(128, 128, 128, 0.14) !important;
+  --tabs-activated-bg: rgba(255, 255, 255, 0.45) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  #root.root {
+    --tabs-activated-bg: rgba(255, 255, 255, 0.14) !important;
+  }
+}
