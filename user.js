@@ -192,3 +192,4 @@ user_pref("zen.tab-unloader.timeout-minutes", 45);
 
 user_pref("browser.tabs.allow_transparent_browser", true);
 user_pref("layout.css.video-dynamic-range.allows-high", true);
+user_pref("layout.frame_rate", 0);
